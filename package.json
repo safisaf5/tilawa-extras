@@ -1,0 +1,28 @@
+{
+  "name": "tilawa-extras",
+  "version": "0.1.0",
+  "description": "Score a recitation and export word times (SRT, WebVTT, CSV) from @tilawa/core events.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE", "NOTICE.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": { "@tilawa/core": "^3.0.0" },
+  "devDependencies": {
+    "@tilawa/core": "^3.0.0",
+    "@types/node": "^26.0.0",
+    "typescript": "^7.0.0",
+    "vitest": "^5.0.0"
+  },
+  "keywords": ["quran", "recitation", "tilawa", "subtitles", "webvtt", "srt"],
+  "author": "safisaf5",
+  "license": "MIT"
+}
