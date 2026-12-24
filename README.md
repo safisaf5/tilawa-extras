@@ -7,8 +7,10 @@ Two small things to do with the events of a [`@tilawa/core`](https://github.com/
 
 They are pure functions. They read events, and never touch the audio, the model or the network. They started as pull requests to Tilawa ([#137](https://github.com/yazinsai/tilawa/pull/137), [#138](https://github.com/yazinsai/tilawa/pull/138)), whose author preferred to keep the SDK small. This package is independent of that project.
 
+It is not on npm yet. Install it from GitHub:
+
 ```sh
-npm install tilawa-extras @tilawa/core
+npm install github:safisaf5/tilawa-extras @tilawa/core
 ```
 
 ## Use
